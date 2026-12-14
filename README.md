@@ -1,6 +1,6 @@
 # ShopEZ - Backend E-Commerce
 
-**Versión 3.0** · Proyecto integrador UIDE · Diciembre 2026
+
 
 | | |
 |---|---|
