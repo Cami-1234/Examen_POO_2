@@ -4,9 +4,8 @@
 
 | | |
 |---|---|
-| **Integrante** | Camila Pillajo (trabajo individual) |
+| **Integrante** | Camila Pillajo |
 | **Fecha** | 13 de diciembre de 2026 |
-| **Lenguaje** | Go 1.22 o superior (solo librería estándar, sin dependencias externas) |
 | **Repositorio** | https://github.com/Cami-1234/Autonomo_2_POO |
 
 ## Objetivo
@@ -68,10 +67,3 @@ Los servicios de administración exigen el header `X-Rol: Admin` (simulación de
 - **Manejo de errores:** errores centinela (`ErrNoEncontrado`, `ErrStockInsuficiente`, ...) comprobados con `errors.Is` y convertidos a 400, 404 o 409.
 - **Concurrencia:** los repositorios usan `sync.RWMutex`. La prueba `TestComprasConcurrentes` lanza 20 compras simultáneas sobre un stock de 4 y verifica que se vendan exactamente 4.
 
-## Limitaciones conocidas
-
-- Los datos viven en memoria: se pierden al reiniciar el servidor.
-- El rol se toma de un header: cualquiera puede enviarlo. No hay contraseñas ni tokens.
-- Solo existe un tipo de producto (electrónico).
-- No hay paginación en los listados.
-- Los pedidos no se pueden consultar ni cancelar después de creados.
